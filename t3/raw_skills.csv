@@ -1,0 +1,21 @@
+job_role,skills
+Data Scientist,python sql machine_learning statistics data_analysis pandas numpy scikit_learn visualization jupyter
+ML Engineer,python machine_learning deep_learning tensorflow pytorch scikit_learn mlops docker kubernetes git
+Data Analyst,sql excel python data_analysis visualization tableau power_bi statistics reporting
+Backend Developer,python java nodejs sql rest_api docker git databases microservices linux
+Frontend Developer,javascript html css react vuejs nodejs git responsive_design ui_ux typescript
+DevOps Engineer,aws docker kubernetes linux ci_cd git automation bash terraform cloud
+Cloud Architect,aws azure gcp cloud docker kubernetes terraform infrastructure networking security
+Cybersecurity Analyst,networking security linux python ethical_hacking firewalls cryptography siem vulnerability
+Full Stack Developer,javascript python html css react nodejs sql docker git rest_api
+AI Engineer,python deep_learning tensorflow pytorch nlp computer_vision transformers huggingface mlops
+Data Engineer,python sql spark hadoop airflow kafka etl cloud databases pipeline
+Mobile Developer,java kotlin swift flutter react_native mobile_development android ios git
+Blockchain Developer,solidity ethereum web3 javascript smart_contracts cryptography blockchain nodejs
+NLP Engineer,python nlp transformers huggingface bert spacy text_processing deep_learning pytorch
+Computer Vision Engineer,python opencv deep_learning pytorch tensorflow image_processing cnn convolutional_networks
+Business Analyst,sql excel data_analysis power_bi tableau communication stakeholder_management reporting agile
+Database Administrator,sql mysql postgresql mongodb databases performance_tuning backup indexing linux
+Systems Administrator,linux windows networking bash powershell active_directory virtualization vmware security
+Game Developer,unity cpp python game_design opengl graphics animation physics_engine
+Robotics Engineer,python cpp ros arduino sensors embedded_systems control_systems automation hardware
